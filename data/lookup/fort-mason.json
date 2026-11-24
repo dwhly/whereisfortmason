@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16",
+ "generated": "2026-11-24",
  "addresses": [
   {
    "address": "2 Fort Mason",
@@ -15,12 +15,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804019,
-      -122.427708
+      37.805112,
+      -122.427289
      ],
-     "m": 288,
-     "label": "Fort Mason 12, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 12"
+     "m": 163,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 16"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -57,12 +57,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804059,
-      -122.427097
+      37.805112,
+      -122.427289
      ],
-     "m": 333,
-     "label": "Fort Mason 13, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 13"
+     "m": 215,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 16"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -141,12 +141,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804059,
-      -122.427097
+      37.805108,
+      -122.427531
      ],
-     "m": 195,
-     "label": "Fort Mason 13, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 13"
+     "m": 155,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 9"
     },
     "Photon (OSM)": {
      "status": "wrong",
@@ -462,12 +462,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.805112,
+      -122.427289
      ],
-     "m": 72,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 69,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 16"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -492,14 +492,13 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "wrong",
+     "status": "pass",
      "at": [
-      37.804059,
-      -122.427097
+      37.805112,
+      -122.427289
      ],
-     "m": 75,
-     "label": "Fort Mason 13, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 13"
+     "m": 47,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -526,11 +525,11 @@
     "OSM Nominatim": {
      "status": "pass",
      "at": [
-      37.805112,
-      -122.427289
+      37.805108,
+      -122.427531
      ],
-     "m": 32,
-     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States"
+     "m": 23,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -555,13 +554,14 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "pass",
+     "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.805112,
+      -122.427289
      ],
-     "m": 57,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
+     "m": 75,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 16"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -777,12 +777,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804059,
-      -122.427097
+      37.805112,
+      -122.427289
      ],
-     "m": 191,
-     "label": "Fort Mason 13, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 13"
+     "m": 92,
+     "label": "Fort Mason 16, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 16"
     },
     "Photon (OSM)": {
      "status": "pass",
