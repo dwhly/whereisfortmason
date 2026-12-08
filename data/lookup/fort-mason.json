@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-08",
  "addresses": [
   {
    "address": "2 Fort Mason",
@@ -57,12 +57,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804251,
-      -122.426154
+      37.805108,
+      -122.427531
      ],
-     "m": 328,
-     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 33"
+     "m": 216,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 9"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -99,12 +99,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805131,
-      -122.427979
+      37.804762,
+      -122.426762
      ],
-     "m": 252,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 295,
+     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 38"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -141,12 +141,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804251,
-      -122.426154
+      37.805108,
+      -122.427531
      ],
-     "m": 143,
-     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 33"
+     "m": 155,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 9"
     },
     "Photon (OSM)": {
      "status": "wrong",
@@ -462,10 +462,10 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.805131,
+      -122.427979
      ],
-     "m": 72,
+     "m": 94,
      "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
      "whats_there": "Fort Mason 9"
     },
@@ -494,12 +494,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805131,
-      -122.427979
+      37.804251,
+      -122.426154
      ],
-     "m": 71,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 120,
+     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 33"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -555,13 +555,14 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "pass",
+     "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.804251,
+      -122.426154
      ],
-     "m": 57,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
+     "m": 180,
+     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 33"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -786,11 +787,11 @@
     "Photon (OSM)": {
      "status": "pass",
      "at": [
-      37.805552,
-      -122.428186
+      37.805577,
+      -122.428077
      ],
-     "m": 1,
-     "label": "William H. Whelan Building 201 Fort Mason"
+     "m": 9,
+     "label": "Golden Gate National Parks Conservancy 201 Fort Mason"
     }
    },
    "city_name": "201 Macarthur Ave"
