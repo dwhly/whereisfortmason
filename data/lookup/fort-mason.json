@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-15",
  "addresses": [
   {
    "address": "2 Fort Mason",
@@ -15,12 +15,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804762,
-      -122.426762
+      37.805108,
+      -122.427531
      ],
-     "m": 203,
-     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 38"
+     "m": 166,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 9"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -57,10 +57,10 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.805131,
+      -122.427979
      ],
-     "m": 216,
+     "m": 221,
      "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
      "whats_there": "Fort Mason 9"
     },
@@ -99,12 +99,12 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.804762,
-      -122.426762
+      37.805108,
+      -122.427531
      ],
-     "m": 295,
-     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 38"
+     "m": 250,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Fort Mason 9"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -141,10 +141,10 @@
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.805131,
+      -122.427979
      ],
-     "m": 155,
+     "m": 192,
      "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
      "whats_there": "Fort Mason 9"
     },
@@ -460,14 +460,13 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "wrong",
+     "status": "pass",
      "at": [
-      37.805131,
-      -122.427979
+      37.804762,
+      -122.426762
      ],
-     "m": 94,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 56,
+     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -492,14 +491,13 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "wrong",
+     "status": "pass",
      "at": [
-      37.804251,
-      -122.426154
+      37.804762,
+      -122.426762
      ],
-     "m": 120,
-     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 33"
+     "m": 56,
+     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -524,13 +522,14 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "pass",
+     "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.804762,
+      -122.426762
      ],
-     "m": 23,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
+     "m": 71,
+     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 38"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -555,14 +554,13 @@
      "status": "not_found"
     },
     "OSM Nominatim": {
-     "status": "wrong",
+     "status": "pass",
      "at": [
-      37.804251,
-      -122.426154
+      37.805108,
+      -122.427531
      ],
-     "m": 180,
-     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Building 33"
+     "m": 57,
+     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
     },
     "Photon (OSM)": {
      "status": "pass",
