@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-22",
  "addresses": [
   {
    "address": "2 Fort Mason",
@@ -10,17 +10,17 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.804762,
+      -122.426762
      ],
-     "m": 166,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 203,
+     "label": "Fort Mason 18, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 38"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -32,16 +32,7 @@
      "label": "Quarters 2 2 Fort Mason"
     }
    },
-   "city_name": "2 Franklin St",
-   "city_twin": {
-    "at": [
-     37.77436,
-     -122.420701
-    ],
-    "km": 3.6,
-    "label": "2 Franklin St, San Francisco, Ca, 94102",
-    "whats_there": "Market Street (Mission)"
-   }
+   "city_name": "2 Franklin St"
   },
   {
    "address": "3 Fort Mason",
@@ -52,7 +43,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "wrong",
@@ -74,16 +65,7 @@
      "label": "Haskell House 3 Fort Mason"
     }
    },
-   "city_name": "3 Franklin St",
-   "city_twin": {
-    "at": [
-     37.774365,
-     -122.420848
-    ],
-    "km": 3.7,
-    "label": "3 Franklin St, San Francisco, Ca, 94102",
-    "whats_there": "The Italian Homemade Company (Civic Center)"
-   }
+   "city_name": "3 Franklin St"
   },
   {
    "address": "4 Fort Mason",
@@ -94,17 +76,17 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.804251,
+      -122.426154
      ],
-     "m": 250,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States",
-     "whats_there": "Fort Mason 9"
+     "m": 364,
+     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 33"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -116,16 +98,7 @@
      "label": "Quarters 4N and 4S 4 Fort Mason"
     }
    },
-   "city_name": "4 Franklin St",
-   "city_twin": {
-    "at": [
-     37.774373,
-     -122.420703
-    ],
-    "km": 3.7,
-    "label": "4 Franklin St, San Francisco, Ca, 94102",
-    "whats_there": "1596 Market Street (Mission)"
-   }
+   "city_name": "4 Franklin St"
   },
   {
    "address": "9 Fort Mason",
@@ -136,7 +109,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "wrong",
@@ -170,7 +143,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -202,7 +175,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -234,7 +207,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -266,7 +239,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -298,7 +271,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -330,7 +303,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -362,7 +335,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -394,7 +367,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -426,7 +399,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -457,7 +430,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -488,7 +461,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -519,7 +492,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "wrong",
@@ -551,16 +524,17 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
-     "status": "pass",
+     "status": "wrong",
      "at": [
-      37.805108,
-      -122.427531
+      37.804251,
+      -122.426154
      ],
-     "m": 57,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
+     "m": 180,
+     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 33"
     },
     "Photon (OSM)": {
      "status": "pass",
@@ -582,7 +556,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -613,7 +587,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -644,7 +618,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -675,7 +649,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -707,7 +681,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -739,7 +713,7 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
      "status": "pass",
@@ -771,25 +745,26 @@
    ],
    "systems": {
     "US Census": {
-     "status": "not_found"
+     "status": "error"
     },
     "OSM Nominatim": {
-     "status": "pass",
+     "status": "wrong",
      "at": [
-      37.805131,
-      -122.427979
+      37.804251,
+      -122.426154
      ],
-     "m": 49,
-     "label": "Fort Mason 9, Marina District, San Francisco, California, 94123, United States"
+     "m": 229,
+     "label": "Fort Mason 17, Marina District, San Francisco, California, 94123, United States",
+     "whats_there": "Building 33"
     },
     "Photon (OSM)": {
      "status": "pass",
      "at": [
-      37.805577,
-      -122.428077
+      37.805552,
+      -122.428186
      ],
-     "m": 9,
-     "label": "Golden Gate National Parks Conservancy 201 Fort Mason"
+     "m": 1,
+     "label": "William H. Whelan Building 201 Fort Mason"
     }
    },
    "city_name": "201 Macarthur Ave"
